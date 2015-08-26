@@ -9,6 +9,8 @@ To install pyenv, follow the instructions provided in their [README](https://git
 Once pyenv is installed and configured, installation of the [Required Software](#required-software) should be handled entirely using pyenv and pip.  
 
 # Required Software  
+Note: Before manually installing any of the following libraries please refer to the documentation under [installation](#installation)
+
 * [Django v.1.8](https://www.djangoproject.com/download/)  
 * [Python v.3.4.3](https://www.python.org/download/releases/3.4.3/)  
 * [mpld3](http://mpld3.github.io/install.html) - requires [matplotlib v.1.3+](http://matplotlib.org/) and [jinja2 v.2.7](http://jinja.pocoo.org/)  
@@ -18,7 +20,7 @@ Once pyenv is installed and configured, installation of the [Required Software](
 Django is a python driven web framework.  With several versions of the framework available, the latest release (at the time of development), version 1.8, was selected due to its improved security layer but version 1.8 demands the latest version of python.  The framework is most likely heavier than the current needs to support the site, but it will allow considerable scalability if the site requirements grow.  An alternate and much lighter framework that may fully address the current requirements is [Flask](http://flask.pocoo.org/).
 
 ## Python
-Django 1.8 requires Python version 3.4 which will be in conflict with the Python versions integrated into the current Ubuntu distributions.  To maintain your system Python libraries along side version 3.4, refer to [Recommened Software](#Recommened-Software) below.  **Warning: Unless you really know what you are doing, DO NOT install python using apt-get** 
+Django 1.8 requires Python version 3.4 which will be in conflict with the Python versions integrated into the current Ubuntu distributions.  To maintain your system Python libraries along side version 3.4, refer to [Recommened Software](#recommened-software).  **Warning: Unless you really know what you are doing, DO NOT install python using apt-get** 
 
 ## mpld3
 mpld3 integrates matplotlib with d3js and allows the rendering of sophisticated graphs to a webpage.  In addition to the primary requirements listed above, mpld3 requires [matplotlib v.1.3+](http://matplotlib.org/) and [jinja2 v.2.7](http://jinja.pocoo.org/) as documented on the [mpld3 install page](http://mpld3.github.io/install.html)
