@@ -9,7 +9,7 @@ To install pyenv, follow the instructions provided in their [README](https://git
 Once pyenv is installed and configured, installation of the [Required Software](#required-software) should be handled entirely using pyenv and pip.  
 
 # Required Software  
-Note: Before manually installing any of the following libraries please refer to the documentation under [installation](#installation)
+Note: Before manually installing any of the following libraries please refer to the documentation detailed by [Installation](#installation)
 
 * [Django v.1.8](https://www.djangoproject.com/download/)  
 * [Python v.3.4.3](https://www.python.org/download/releases/3.4.3/)  
